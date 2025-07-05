@@ -4,7 +4,7 @@ Creatures
 
 ***
 
-`TrinityCore DB Creature Guids ends at: 214003` 
+`TrinityCore DB Creature Guids ends at: 214003`  
 `TrinityCore DB Creature Template IDs ends at: 43282`
 
 `Custom NPC Bots Creature Guids start at: 700000`  
